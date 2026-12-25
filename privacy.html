@@ -12,12 +12,13 @@
 <li><b>Timeline:</b> up to 1,000 events, such as connections, warnings, tests and ejects, with the time and the names of devices and drives.</li>
 <li><b>Power:</b> watts, battery level and whether a charger was connected, once a minute, for about three days of use.</li>
 <li><b>Cables:</b> the names you give them, and the best speed and wattage seen.</li>
+<li><b>The Mac's own disk:</b> how much is read and written each day, for up to 90 days, and speed test results.</li>
 <li><b>Settings:</b> your choices and window positions.</li>
 </ul>
 <p>This is saved in the app's own folder on your Mac. We cannot see it. If you back up your Mac, your backup may include it.</p>
 <p>The app also reads details about ports, cables, chargers, displays, the battery and connected devices, to show them to you. If a drive cannot be ejected, it shows the name of the app macOS says is using it. It does not read the contents of your files.</p>
 <h2>Speed test</h2>
-<p>When you start a speed test, the app writes a temporary file of up to 512 MB of random data to the drive you chose, reads it back and deletes it. If the test is cut off, the file may be left behind until a later test removes it. Its name starts with <code>.plugspeed-test-</code> and you can delete it.</p>
+<p>When you start a speed test, the app writes a temporary file of up to 512 MB of random data to the drive you chose, or to the app's own folder when you test the Mac's disk, reads it back and deletes it. If the test is cut off, the file may be left behind until a later test removes it. Its name starts with <code>.plugspeed-test-</code> and you can delete it.</p>
 <h2>Internet and purchases</h2>
 <p>The app contacts the App Store to show and check the Pro purchase. It makes no other internet connections. Apple handles downloads, updates, payments and refunds under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. Apple gives us sales reports, which do not include your name, email address or payment details.</p>
 <h2>When information leaves the app</h2>
@@ -29,7 +30,7 @@
 <p>If you email us, we receive your address and what you send. We use it only to reply and fix the problem. You can ask us to delete it at any time.</p>
 <h2>Deleting your information</h2>
 <ul>
-<li>In History, <b>Forget</b> removes a drive or cable, and <b>Clear</b> removes the timeline or power log.</li>
+<li>In History, <b>Forget</b> removes a drive or cable, and <b>Clear</b> removes the timeline, power log or daily disk totals.</li>
 <li>To remove everything, quit the app and delete <code>~/Library/Containers/io.github.ksanjeev284.plugspeed</code>.</li>
 </ul>
 <h2>Changes and contact</h2>
